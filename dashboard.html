@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in – Rangi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+
+<div class="auth">
+  <!-- Left: colour and words -->
+  <aside class="auth-art">
+    <div class="aurora" aria-hidden="true">
+      <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
+    </div>
+    <a href="index.html" class="logo"><span class="logo-mark"></span>Rangi</a>
+    <div class="auth-words">
+      <h1><span class="rotator" id="rotator" aria-live="polite">Welcome</span><br>to your colourful corner.</h1>
+      <p>Good work grows in a calm place. Sign in to pick up where you left off, or create an account to start something new.</p>
+    </div>
+    <p class="auth-foot">“Rangi” means colour in Swahili.</p>
+  </aside>
+
+  <!-- Right: forms -->
+  <main class="auth-panel">
+    <div class="auth-card">
+      <div class="tabs" id="tabs" data-active="signin" role="tablist">
+        <span class="tab-pill" aria-hidden="true"></span>
+        <button class="tab" role="tab" id="tab-signin" data-tab="signin" aria-selected="true" aria-controls="signin-form">Sign in</button>
+        <button class="tab" role="tab" id="tab-signup" data-tab="signup" aria-selected="false" aria-controls="signup-form">Create account</button>
+      </div>
+
+      <!-- Sign in -->
+      <form id="signin-form" novalidate aria-labelledby="tab-signin">
+        <h2 class="form-title">Welcome back</h2>
+        <p class="form-sub">Enter your details to continue.</p>
+
+        <div class="field">
+          <label for="si-email">Email</label>
+          <div class="input-wrap"><input id="si-email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+          <p class="error" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="si-pass">Password</label>
+          <div class="input-wrap has-eye">
+            <input id="si-pass" type="password" autocomplete="current-password" placeholder="Your password" required>
+            <button type="button" class="eye" aria-label="Show password" data-eye="si-pass">👁</button>
+          </div>
+          <p class="error" role="alert"></p>
+        </div>
+
+        <div class="row">
+          <label class="check"><input type="checkbox" id="remember"> Keep me signed in</label>
+          <a href="#" id="forgot">Forgot password?</a>
+        </div>
+
+        <button class="btn btn-primary btn-block" type="submit">Sign in</button>
+        <p class="status" id="si-status" role="status"></p>
+      </form>
+
+      <!-- Sign up -->
+      <form id="signup-form" novalidate hidden aria-labelledby="tab-signup">
+        <h2 class="form-title">Let’s get you started</h2>
+        <p class="form-sub">It takes less than a minute.</p>
+
+        <div class="field">
+          <label for="su-name">Your name</label>
+          <div class="input-wrap"><input id="su-name" type="text" autocomplete="name" placeholder="Amani Juma" required></div>
+          <p class="error" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="su-email">Email</label>
+          <div class="input-wrap"><input id="su-email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+          <p class="error" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="su-pass">Password</label>
+          <div class="input-wrap has-eye">
+            <input id="su-pass" type="password" autocomplete="new-password" placeholder="At least 8 characters" required>
+            <button type="button" class="eye" aria-label="Show password" data-eye="su-pass">👁</button>
+          </div>
+          <div class="meter" aria-hidden="true"><i id="meter-bar"></i></div>
+          <p class="meter-text" id="meter-text">Use letters, numbers and a symbol for a strong password.</p>
+          <p class="error" role="alert"></p>
+        </div>
+
+        <button class="btn btn-primary btn-block" type="submit">Create my account</button>
+        <p class="status" id="su-status" role="status"></p>
+      </form>
+
+      <a class="back-home" href="index.html">Back to home</a>
+    </div>
+  </main>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
